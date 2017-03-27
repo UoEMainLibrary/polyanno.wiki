@@ -1,16 +1,15 @@
-*  ### [Home/Introduction](#)
+*  ### [Home/Introduction](https://github.com/UoEMainLibrary/polyanno/wiki)
 *  [Basic Examples](#)
-*  [Get In Touch!](#)
 
-*  ### [Quickstart](#)
+*  ### [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki)
 
-*  ### [Setup Options](#)
+*  ### [Setup](https://github.com/UoEMainLibrary/polyanno/wiki)
 *  [Dependencies](#)
 *  [Page Structure](#)
 *  [The Image](#)
 *  [Setup Function](#)
 
-*  ### [The Polyanno Code](#)
+*  ### [Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki)
 *  [Annotations](#)
 *  [Vectors](#)
 *  [Transcriptions and Translations](#)
