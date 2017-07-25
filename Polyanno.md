@@ -107,9 +107,9 @@ Property | Type | Default | Description
 
 Property | Type | Default | Description
 --- | --- | --- | --- 
-**editor** | `String` | "#EC0028" | HTML colour
-**vector** | `String` | "#EC0028" | HTML colour
-**span** | `String` | "#EC0028" | HTML colour
+**editor** | `String` | `"#EC0028"` | HTML colour
+**vector** | `String` | `"#EC0028"` | HTML colour
+**span** | `String` | `"#EC0028"` | HTML colour
 
 
 
@@ -117,9 +117,9 @@ Property | Type | Default | Description
 
 Property | Type | Default | Description
 --- | --- | --- | --- 
-**editor** | `String` | "buttonface" | HTML colour
-**vector** | `String` | "#03f" | HTML colour
-**span** | `String` | "transparent" | HTML colour
+**editor** | `String` | `"buttonface"` | HTML colour
+**vector** | `String` | `"#03f"` | HTML colour
+**span** | `String` | `"transparent"` | HTML colour
 
 
 
@@ -127,9 +127,9 @@ Property | Type | Default | Description
 
 Property | Type | Default | Description
 --- | --- | --- | --- 
-**editor** | `String` | "yellow" | HTML colour
-**vector** | `String` | "yellow" | HTML colour
-**span** | `String` | "yellow" | HTML colour
+**editor** | `String` | `"yellow"` | HTML colour
+**vector** | `String` | `"yellow"` | HTML colour
+**span** | `String` | `"yellow"` | HTML colour
 
 
 
@@ -221,7 +221,7 @@ The properties of this object are used to define the JS and CSS effect functions
 
 Property | Type | Default | Description
 --- | --- | --- | --- 
-**editor** | `Function` | null | Animation callback for the editor UI whilst the buildingParents process is live.
+**editor** | `Function` | `null` | Animation callback for the editor UI whilst the buildingParents process is live.
 **buildingParents** | `Object` | | See the BuildingParents Effects Object below for more information.
 
 
@@ -232,10 +232,10 @@ Not to be confused the Polyanno.buildingParents object (sorry for this)!
 
 Property | Type | Default | Description
 --- | --- | --- | --- 
-**transcription** | `Function` | null | The callback for the animation of the transcriptions corresponding to the vectors being linked.
-**translation** | `Function` | null | The callback for the animation of the translations corresponding to the vectors being linked.
-**vector.mouseover** | `Object` | undefined | Dictionary where the animation callback for mouseover are stored using the Leaflet._id of the vectors as their key
-**vector.mouseout** | `Object` | undefined | Dictionary where the animation callback for mouseout are stored using the Leaflet._id of the vectors as their key
+**transcription** | `Function` | `null` | The callback for the animation of the transcriptions corresponding to the vectors being linked.
+**translation** | `Function` | `null` | The callback for the animation of the translations corresponding to the vectors being linked.
+**vector.mouseover** | `Object` | `undefined` | Dictionary where the animation callback for mouseover are stored using the Leaflet._id of the vectors as their key
+**vector.mouseout** | `Object` | `undefined` | Dictionary where the animation callback for mouseout are stored using the Leaflet._id of the vectors as their key
 
 
 
@@ -315,6 +315,20 @@ These objects are the annotations as outlined and defined by the [W3C Web Annota
 ## Polyanno.annotation
 
 
+
+### Usage Example
+
+```
+var myAnnotation = new Polyanno.annotation({
+	body: {},
+	target: [
+		{}
+	]
+});
+```
+
+
+
 ### Properties 
 
 
@@ -379,6 +393,18 @@ Event | Data | Description
 
 
 The collection of Polyanno.annotation objects.
+
+
+
+### Usage Example
+
+
+```
+
+Polyanno.annotations.add(myAnnotation);
+
+```
+
 
 
 ### Properties 
@@ -510,6 +536,20 @@ Property | Type | Default | Description
 ## Polyanno.transcription
 
 
+
+### Usage Example
+
+```
+
+var myTranscription = new Polyanno.annotation({
+
+});
+
+```
+
+
+
+
 ### Properties 
 
 * Properties inherited from Polyanno.baseAnnotationObject
@@ -555,6 +595,18 @@ The collection of Polyanno.transcription objects.
 
 
 
+
+
+### Usage Example
+
+```
+
+Polyanno.transcriptions.findById();
+
+```
+
+
+
 ### Methods (Plural)
 
 * Methods inherited from Polyanno.collections
@@ -577,9 +629,21 @@ The collection of Polyanno.transcription objects.
 
 # Translations
 
+Currently the setup for Polyanno is working towards translations of the transcriptions into one single language but support for multiple languages may be implemented in the future. However, there are not yet anything strictly defining the language itself, will be application specific.
 
 ---
 ## Polyanno.translation
+
+
+
+
+
+### Usage Example
+
+```
+
+
+```
 
 
 
@@ -627,6 +691,16 @@ polyanno_updated |  | Triggered after the object's properties have been updated.
 The collection of Polyanno.translation objects.
 
 
+
+
+### Usage Example
+
+```
+
+```
+
+
+
 ### Methods (Plural)
 
 * Methods inherited from Polyanno.collections
@@ -649,6 +723,17 @@ The vectors are the shapes that select the region of the image containing the te
 
 ---
 ## Polyanno.vector
+
+
+
+### Usage Example
+
+```
+
+
+```
+
+
 
 
 ### Properties 
@@ -701,6 +786,16 @@ polyanno_updated |  | Triggered after the object's properties have been updated.
 ## Polyanno.vectors
 
 
+
+### Usage Example
+
+```
+
+```
+
+
+
+
 ### Methods (Plural)
 
 * Methods inherited from Polyanno.collections
@@ -730,6 +825,16 @@ These are the objects that are used to handle the processes within the UI to all
 This is used to temporarily gather the different "equivalent" objects (that share a common annotation relationship e.g. are all bodies of one) that are being handled simultaneously to prevent unecessary repeated lookups through the annotation models properties.
 
 
+
+
+### Usage Example
+
+```
+
+```
+
+
+
 ### Properties
 
 Property | Type | Default | Description
@@ -747,6 +852,17 @@ textHighlighting | `Object` |  | See textHighlighting object for more informatio
 **Polyanno.selected.textHighlighting Properties**
 
 These are the properties used in the process of textHighlighting - when the user selects text within a transcription or translation in order to offer an alternative.
+
+
+
+### Usage Example
+
+```
+
+```
+
+
+
 
 Property | Type | Default | Description
 --- | --- | --- | --- 
@@ -782,6 +898,16 @@ The editors are the boxes within the UI that the user can interact with and all 
 
 ---
 ## Polyanno.editor
+
+
+
+
+### Usage Example
+
+```
+
+```
+
 
 
 ### Properties
@@ -822,6 +948,16 @@ The collection containing all the Polyanno.editor objects being handled by the p
 
 
 
+
+
+### Usage Example
+
+```
+
+```
+
+
+
 ### Methods (Plural)
 
 * Methods inherited from Polyanno.collections
@@ -854,6 +990,16 @@ Method | Returns | Description
 This handles the information relating to the process of adding existing Polyanno objects as bodies and targets to annotation models, typically by drawing the shared canvas vector for an existing textual object.
 
 
+
+
+### Usage Example
+
+```
+
+```
+
+
+
 ### Properties
 
 Property | Type | Default | Description
@@ -874,6 +1020,16 @@ leafletControl | `Leaflet Draw Control Object` | | Defining the control options 
 
 
 This handles the process of linking vectors to identify or create a common parent and annotation model target. In the UI this is normally done by selecting the shapes in order of the text reading, then the common parent shape and text annotations are automatically generated by the Polyanno package.
+
+
+
+
+### Usage Example
+
+```
+
+```
+
 
 
 ### Properties
