@@ -24,13 +24,11 @@ Now you have NPM installed you easily install the software recommended for the b
 You will need your own local copy of the Polyanno package and this is easily done using the Github repo right here!
 
 ```
- git clone ""
+ git clone "https://github.com/UoEMainLibrary/polyanno.git"
 ```
 
-### 6. 
 
-
-### 7. Get Polyanno Setup
+### 6. Get Polyanno Setup
 
 You will need to make sure that your device has all the necessary software packages to work with Polyanno and this is easily done through the example folder by going inside it on your command line window, and simply typing "npm install".
 
@@ -38,16 +36,17 @@ You will need to make sure that your device has all the necessary software packa
  npm install
 ```
 
-### 8. Get Polyanno Running
+### 7. Get Polyanno Running
 
 ```
 npm start
 ```
 
-### 9. 
+### 8. Visit Localhost
 
+The default address for running is "http://localhost:8080" so visit that address to see the example in action!
 
-### 10. Choose Your Options!
+### 9. Choose Your Options!
 
 If you open up the **example.js** file then you will see a basic example of a Polyanno application. For more information about the different options available to setup Polyanno to your needs, see the [Setup Function](#) section of the longer guide, but if you want to you can just leave the options given in the example provided.
 
@@ -59,9 +58,15 @@ Polyanno uses the IIIF API framework so all you have to do is change the variabl
  imageViewing = ""
 ```
 
-Don't have a clue what IIIF is? 
+After you have made the change, simply repeat restart (step 7 again) and refresh the page to see your version in action!
+
+### 10. Add Storage
+
+If you are looking to save the results of your annotations then you can use your own storage, or head over to Polyanno Storage to use the ready made package to make things even easier!
+
+## Don't have a clue what IIIF is? 
 See here for more information about it. It is the standard format for loading the large, high resolution images commonly used by museums, libraries, and other collections around the world.
 
-If you don't have any IIIF images of your own then don't worry! You can go find your favourites from amongst the collections of others who are kind enough to share them online, for example ...
+If you don't have any IIIF images of your own then don't worry! You can go find your favourites from amongst the collections of others who are kind enough to share them online.
 
 So there you go! Hope that has been helpful (and not too patronising for the more advanced technical users)! Happy annotating!
