@@ -58,11 +58,41 @@ These are objects that are unlikely to be used directly when working with the or
 
 
 
+
+
+### Usage Example
+
+```
+
+```
+
+
+
 ---
 ## Polyanno.urls
 
 
-These are the important urls used if using any of the in-built AJAX REST API support to connect a Polyanno application to a REST back end, with defaults defined to support basic default usage of the Polyanno Storage Node package.
+These are the important urls used if using any of the in-built AJAX REST API support to connect a Polyanno application to a REST back end, with defaults defined to support basic default usage of the Polyanno Storage Node package. These are used to define the URIs needed for the id properties of the annotation model components.
+
+
+
+### Usage Example
+
+```
+// Changing the value of the URL used for generating Polyanno.vector ids:
+
+Polyanno.urls.vector = "https://myexample.com/vectors";
+
+
+// So now if a new vector is created the id will use the new url:
+
+var defaultVec = new Polyanno.vector(opts);
+
+//// -->  defaultVec.id = "https://myexample.com/vectors/23984729562893659"
+
+```
+
+
 
 
 ### Properties
@@ -91,6 +121,20 @@ None.
 
 
 Because there are various situations where the colours change throughout use of the package, rather than leaving users to manually override the defaults in each situation, the colours used are defined in one object, Polyanno.colours, which can be redefined for more effective adaption.
+
+
+
+
+### Usage Example
+
+```
+// Changing the colour of the vectors during the highlighting process:
+
+Polyanno.colours.highlight.vector = "white";
+
+
+```
+
 
 
 ### Properties
@@ -156,6 +200,21 @@ None.
 These are the objects containing the variables that contain the HTML (as strings) used to dynamically generate the DOM.
 
 
+
+
+### Usage Example
+
+```
+// Changing the symbol for the transcriptions:
+
+
+
+```
+
+
+
+
+
 ### Properties
 
 
@@ -217,6 +276,23 @@ None.
 The properties of this object are used to define the JS and CSS effect functions used to animate the DOM during default Polyanno behaviour.
 
 
+
+
+### Usage Example
+
+
+```
+
+// 
+
+
+
+```
+
+
+
+
+
 ### Properties
 
 Property | Type | Default | Description
@@ -266,6 +342,32 @@ These are the objects used to form and handle the components of the different We
 ## Polyanno.collections
 
 This defines the behaviour of groups of Polyanno objects to ensure consistency and checks, especially if importing objects from an external source rather than those generated within the package.
+
+
+
+
+
+### Usage Example
+
+
+```
+// Creating a colection that can only accept Polyanno.annotation objects:
+
+var myAnnotationCollection = new Polyanno.collections(Polyanno.annotation);
+
+// So now if a valid annotation is added, it is added to the array:
+
+myAnnotationCollection.add(anAnnotation);
+
+//// --> 
+
+// But a Polyanno.vector object is rejected:
+
+myAnnotationCollection.add();
+
+//// --> 
+
+```
 
 
 
