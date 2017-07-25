@@ -1,9 +1,9 @@
 ---
 
 
-![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/polyannoFullLogoLowRes.png)
+![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png)
 
-# Polyanno API
+# Polyanno API Objects
 
 
 ---
@@ -62,7 +62,7 @@ These are objects that are unlikely to be used directly when working with the or
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -78,7 +78,7 @@ These are the important urls used if using any of the in-built AJAX REST API sup
 
 ### Usage Example
 
-```
+```js
 // Changing the value of the URL used for generating Polyanno.vector ids:
 
 Polyanno.urls.vector = "https://myexample.com/vectors";
@@ -127,7 +127,7 @@ Because there are various situations where the colours change throughout use of 
 
 ### Usage Example
 
-```
+```js
 // Changing the colour of the vectors during the highlighting process:
 
 Polyanno.colours.highlight.vector = "white";
@@ -204,7 +204,7 @@ These are the objects containing the variables that contain the HTML (as strings
 
 ### Usage Example
 
-```
+```js
 // Changing the symbol for the transcriptions:
 
 
@@ -214,9 +214,10 @@ These are the objects containing the variables that contain the HTML (as strings
 
 
 
-
 ### Properties
 
+![Menu Showing Symbols](https://github.com/UoEMainLibrary/polyanno/wiki/images/NewVectorMenuOpen.png)
+*The symbol used on the add new transcription button is defined in the Polyanno.HTML.symbols.transcription property*
 
 **Polyanno.HTML.symbols Properties**
 
@@ -276,12 +277,13 @@ None.
 The properties of this object are used to define the JS and CSS effect functions used to animate the DOM during default Polyanno behaviour.
 
 
-
+![Menu Showing Symbols](https://github.com/UoEMainLibrary/polyanno/wiki/images/buildingParents2.png)
+*The spans of the transcriptions being added (in the editor on the right) during the buildingParents process are animated using the callbacks defined in the Polyanno.intEffects.buildingParents.transcription property*
 
 ### Usage Example
 
 
-```
+```js
 
 // 
 
@@ -350,7 +352,7 @@ This defines the behaviour of groups of Polyanno objects to ensure consistency a
 ### Usage Example
 
 
-```
+```js
 // Creating a colection that can only accept Polyanno.annotation objects:
 
 var myAnnotationCollection = new Polyanno.collections(Polyanno.annotation);
@@ -420,7 +422,7 @@ These objects are the annotations as outlined and defined by the [W3C Web Annota
 
 ### Usage Example
 
-```
+```js
 var myAnnotation = new Polyanno.annotation({
 	body: {},
 	target: [
@@ -501,7 +503,7 @@ The collection of Polyanno.annotation objects.
 ### Usage Example
 
 
-```
+```js
 
 Polyanno.annotations.add(myAnnotation);
 
@@ -641,7 +643,7 @@ Property | Type | Default | Description
 
 ### Usage Example
 
-```
+```js
 
 var myTranscription = new Polyanno.annotation({
 
@@ -701,7 +703,7 @@ The collection of Polyanno.transcription objects.
 
 ### Usage Example
 
-```
+```js
 
 Polyanno.transcriptions.findById();
 
@@ -742,7 +744,7 @@ Currently the setup for Polyanno is working towards translations of the transcri
 
 ### Usage Example
 
-```
+```js
 
 
 ```
@@ -797,7 +799,7 @@ The collection of Polyanno.translation objects.
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -830,7 +832,7 @@ The vectors are the shapes that select the region of the image containing the te
 
 ### Usage Example
 
-```
+```js
 
 
 ```
@@ -891,7 +893,7 @@ polyanno_updated |  | Triggered after the object's properties have been updated.
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -931,7 +933,7 @@ This is used to temporarily gather the different "equivalent" objects (that shar
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -959,7 +961,7 @@ These are the properties used in the process of textHighlighting - when the user
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -1006,7 +1008,7 @@ The editors are the boxes within the UI that the user can interact with and all 
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -1054,7 +1056,7 @@ The collection containing all the Polyanno.editor objects being handled by the p
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -1096,7 +1098,7 @@ This handles the information relating to the process of adding existing Polyanno
 
 ### Usage Example
 
-```
+```js
 
 ```
 
@@ -1128,7 +1130,7 @@ This handles the process of linking vectors to identify or create a common paren
 
 ### Usage Example
 
-```
+```js
 
 ```
 

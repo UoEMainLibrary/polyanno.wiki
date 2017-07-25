@@ -1,4 +1,4 @@
-![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/polyannoFullLogoLowRes.png)
+![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png)
 
 ## Setup Options
 
@@ -67,7 +67,7 @@ At the bottom of the body:
 
 For the components to lad into, you need to have certain HTML objects on the page:
 
-```
+```html
 	<div data-role="main" class="ui-content">
 		<div id="main page" class="container polyanno-page-body">
 
@@ -96,7 +96,7 @@ Firstly you need to define the **imageSelected** variable. These needs to be the
 
 For example:
 ```
-imageSelected = "http://images.is.ed.ac.uk/luna/servlet/iiif/UoEwmm~2~2~77099~164515/info.json";
+imageSelected = "https://images.is.ed.ac.uk/luna/servlet/iiif/UoEwmm~2~2~77099~164515/info.json";
 ```
 
 In the application for the University of Edinburgh Polyglot website, this definition is dynamic using the website URL to change it.
