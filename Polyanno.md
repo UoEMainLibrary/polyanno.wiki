@@ -1,11 +1,16 @@
+---
+
 
 ![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/polyannoFullLogoLowRes.png)
 
 # Polyanno API
+
+
 ---
 
+
 # Contents
----
+
 
 * ### [Introduction](#Introduction)
 
@@ -31,27 +36,31 @@
 *  [Editors](#Editors)
 *  [Selected](#Selected)
 
+
 ---
 
+
 # Introduction
----
+
 
 This documentation covers the objects, their properties, methods, and events that are used within the Polyanno package. 
 
 The package was originally only being designed specifically for use by the University of Edinburgh's website before the decision was made to share it as an API, so there are still general global variables listed within the package leftover from the development process. Things are slowly being restructured to be exposed and formatted for ease of use by other developers but this documentation will only provide information about the variables that have been moved under the Polyanno object (so used through use of Polyanno.variable_name format). Please be patient during this process!
 
+
 ---
 
+
 # Generic Polyanno Objects
----
+
 
 These are objects that are unlikely to be used directly when working with the original intended use cases of Polyanno, however they may be used by those wishing to adapt the package for more experimental applications. They define the shared features of the other Polyanno objects that inherit from them.
 
 
 
-
-## Polyanno.urls
 ---
+## Polyanno.urls
+
 
 These are the important urls used if using any of the in-built AJAX REST API support to connect a Polyanno application to a REST back end, with defaults defined to support basic default usage of the Polyanno Storage Node package.
 
@@ -77,9 +86,9 @@ None.
 None.
 
 
-
-## Polyanno.colours
 ---
+## Polyanno.colours
+
 
 Because there are various situations where the colours change throughout use of the package, rather than leaving users to manually override the defaults in each situation, the colours used are defined in one object, Polyanno.colours, which can be redefined for more effective adaption.
 
@@ -140,9 +149,9 @@ Method | Returns | Description
 None.
 
 
-
-## Polyanno.HTML
 ---
+## Polyanno.HTML
+
 
 These are the objects containing the variables that contain the HTML (as strings) used to dynamically generate the DOM.
 
@@ -201,9 +210,9 @@ None.
 
 
 
-
-## Polyanno.intEffects
 ---
+## Polyanno.intEffects
+
 
 The properties of this object are used to define the JS and CSS effect functions used to animate the DOM during default Polyanno behaviour.
 
@@ -246,12 +255,14 @@ None.
 
 ---
 
+
 # Annotation Model Objects
----
+
 
 These are the objects used to form and handle the components of the different Web Annotation Models.
 
 
+---
 ## Polyanno.collections
 
 This defines the behaviour of groups of Polyanno objects to ensure consistency and checks, especially if importing objects from an external source rather than those generated within the package.
@@ -291,14 +302,16 @@ Event | Data | Description
 **polyanno_deleting** | | Triggered when the collection is being deleted.
 
 
+---
 
 
 # Annotations
----
+
 
 These objects are the annotations as outlined and defined by the [W3C Web Annotation Model standards](http://www.w3.org/TR/annotation-model/).
 
 
+---
 ## Polyanno.annotation
 
 
@@ -361,9 +374,9 @@ Event | Data | Description
 **polyanno_updated** |  | Triggered after the object's properties have been updated.
 
 
-
-## Polyanno.annotations
 ---
+## Polyanno.annotations
+
 
 The collection of Polyanno.annotation objects.
 
@@ -397,9 +410,9 @@ Method | Returns | Description
 
 
 
-
-## Polyanno.baseAnnotationObject
 ---
+## Polyanno.baseAnnotationObject
+
 
 This defines the shared characteristics of objects that are bodies or targets in annotation models.
 
@@ -449,9 +462,9 @@ None.
 
 
 
-
-## Polyanno.baseTextObject
 ---
+## Polyanno.baseTextObject
+
 
 This defines the shared characteristics of objects that are bodies or targets in annotation models and are primarily of textual content.
 
@@ -486,15 +499,16 @@ Property | Type | Default | Description
 
 
 
-
+---
 
 
 # Transcriptions
+
+
+
 ---
-
-
 ## Polyanno.transcription
----
+
 
 ### Properties 
 
@@ -533,9 +547,9 @@ polyanno_updating |  | Triggered before the object's properties have been update
 polyanno_updated |  | Triggered after the object's properties have been updated.
 
 
-
-##Polyanno.transcriptions
 ---
+##Polyanno.transcriptions
+
 
 The collection of Polyanno.transcription objects.
 
@@ -558,15 +572,15 @@ The collection of Polyanno.transcription objects.
 
 
 
-
+---
 
 
 # Translations
+
+
 ---
-
-
 ## Polyanno.translation
----
+
 
 
 ### Properties 
@@ -606,9 +620,9 @@ polyanno_updating |  | Triggered before the object's properties have been update
 polyanno_updated |  | Triggered after the object's properties have been updated.
 
 
-
-##Polyanno.translations
 ---
+##Polyanno.translations
+
 
 The collection of Polyanno.translation objects.
 
@@ -625,18 +639,17 @@ The collection of Polyanno.translation objects.
 
 
 
-
+---
 
 # Vectors
----
 
 
 The vectors are the shapes that select the region of the image containing the text. They are created and defined through the Leaflet Draw package but for the purposes of linking them consistently in the annotation models they can be handled as Polyanno objects, that are "notGeoJSONs" (the basic GeoJSON structure but with the term "not" appended to the beginning of the fields due to the lack of support for GeoJSONs using a simple coordinate system) with additional properties added.
 
 
-
-## Polyanno.vector
 ---
+## Polyanno.vector
+
 
 ### Properties 
 
@@ -682,9 +695,10 @@ polyanno_updating |  | Triggered before the object's properties have been update
 polyanno_updated |  | Triggered after the object's properties have been updated.
 
 
-
-##Polyanno.vectors
 ---
+
+
+## Polyanno.vectors
 
 
 ### Methods (Plural)
@@ -701,6 +715,7 @@ polyanno_updated |  | Triggered after the object's properties have been updated.
 ---
 
 # UI Objects
+
 ---
 
 
@@ -708,8 +723,9 @@ These are the objects that are used to handle the processes within the UI to all
 
 
 
-## Polyanno.selected
 ---
+## Polyanno.selected
+
 
 This is used to temporarily gather the different "equivalent" objects (that share a common annotation relationship e.g. are all bodies of one) that are being handled simultaneously to prevent unecessary repeated lookups through the annotation models properties.
 
@@ -728,7 +744,7 @@ textHighlighting | `Object` |  | See textHighlighting object for more informatio
 
 
 
-**Polyanno.selected.textHighlighting Properties **
+**Polyanno.selected.textHighlighting Properties**
 
 These are the properties used in the process of textHighlighting - when the user selects text within a transcription or translation in order to offer an alternative.
 
@@ -756,16 +772,16 @@ Method | Returns | Description
 
 
 
+---
 
 # Editors
----
 
 
 The editors are the boxes within the UI that the user can interact with and all the supporting information (the objects not directly seen but linked via the annotation models handled) for them.
 
 
-## Polyanno.editor
 ---
+## Polyanno.editor
 
 
 ### Properties
@@ -798,9 +814,8 @@ Method | Returns | Description
 None.
 
 
-
-## Polyanno.editors
 ---
+## Polyanno.editors
 
 
 The collection containing all the Polyanno.editor objects being handled by the page.
@@ -832,9 +847,8 @@ Method | Returns | Description
 
 
 
-
-## Polyanno.connectingEquals
 ---
+## Polyanno.connectingEquals
 
 
 This handles the information relating to the process of adding existing Polyanno objects as bodies and targets to annotation models, typically by drawing the shared canvas vector for an existing textual object.
@@ -855,9 +869,8 @@ leafletControl | `Leaflet Draw Control Object` | | Defining the control options 
 
 
 
-
-## Polyanno.buildingParents
 ---
+## Polyanno.buildingParents
 
 
 This handles the process of linking vectors to identify or create a common parent and annotation model target. In the UI this is normally done by selecting the shapes in order of the text reading, then the common parent shape and text annotations are automatically generated by the Polyanno package.
