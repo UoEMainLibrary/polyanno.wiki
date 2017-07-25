@@ -66,7 +66,8 @@ The [W3C Web Annotation Model](http://www.w3.org/TR/annotation-model/) is a stan
 The standard asks that for the annotation relationships that exist, you generate a JSON file, ideally with a unique URL for an `id`, that points to the thing being annotated (the `body` property) and the thing that is doing the annotating (the `target` property).
 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/WebAnnotationModelBasicDiagram.gif)
-*An annotation file*
+
+*A diagram of an annotation file*
 
 
 In order to comply with this, Polyanno breaks down the different annotation components involved with the transcription and translation of an image:
@@ -74,11 +75,13 @@ In order to comply with this, Polyanno breaks down the different annotation comp
 
 ![Generic components](https://github.com/UoEMainLibrary/polyanno/wiki/images/PolyannoAnnoComponentsGeneral.gif)
 
+*A diagram of typical components involved with a Polyanno annotation model*
 
 Polyanno generates annotation JSONs defining firstly, that the shapes drawn around text on the image (known as vectors) are annotations of the image:
 
 
-![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/AnnotationMapping2.gif)
+![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/AnnotationModel2.gif)
+
 *Diagram of the annotation model structure of the shapes to the image*
 
 
@@ -86,6 +89,7 @@ Then defining the textual components (assumed to be transcriptions and translati
 
 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/AnnotationMapping1.gif)
+
 *Diagram of the annotation model structure of the text to the image regions and shapes*
 
 
@@ -93,6 +97,7 @@ Finally also defining components that are inside (smaller than and fully enclose
 
 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/AnnotationMapping16.gif)
+
 *Diagram of the annotation model structure of the hierarchy or granularity of the components*
 
 
@@ -100,6 +105,7 @@ For a given image handled by Polyanno, there may be various different components
 
 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/AnnotationMapping12.gif)
+
 *Diagram showing the annotation model components involved with one image*
 
 
@@ -109,6 +115,7 @@ Therefore multiple, adjacent, independent annotation models may be present for a
 
 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/PolyannoAnno8.gif)
+
 *Diagram showing multiple independent adjacent annotation models for one image*
 
 
@@ -117,6 +124,7 @@ Within the Polyanno UI, there exist individual boxes on screen for each differen
 **Polyanno editors** are objects not involved in the model but used within the application `to contain both the information about these HTML boxes within the UI, and the other information involved with that annotation model`, such as the vector that the new transcription is annotating and the annotation JSON defining this.
 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/NewTranscriptionEditorOpen.png)
+
 *The Polyanno UI with a box open to allow the creation of a new transcription component - the information about this and the model it is handling will be defined in a Polyanno.editor object*
 
 
