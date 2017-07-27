@@ -20,26 +20,44 @@ This Wiki is under development so please be patient as these links may be changi
 
 ### How It Works
 [Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Objects)
+
+
 [Polyanno Processes](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Processes)
+
+
 [Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Voting)
 
 ### Tutorial
 [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
+
+
 [Demos](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart#Demos)
 
 ### Setup
 [Dependencies](https://github.com/UoEMainLibrary/polyanno/wiki/Setup#Dependencies)
+
+
 [Page Structure](https://github.com/UoEMainLibrary/polyanno/wiki/Setup#Page-Structure)
+
+
 [The Image](https://github.com/UoEMainLibrary/polyanno/wiki/Setup#The-Image)
+
+
 [Setup Function](https://github.com/UoEMainLibrary/polyanno/wiki/Setup#setup-Function)
 
 ### Polyanno API
 [Generic Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Generic-Polyanno-Objects)
-*[Urls](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.urls)*
-*[Colours](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.colours)*
-*[HTML](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.HTML)*
-*[intEffects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.intEffects)*
+
+
+* *[Urls](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.urls)*
+* *[Colours](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.colours)*
+* *[HTML](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.HTML)*
+* *[intEffects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.intEffects)*
+
+
 [Annotation Model Objects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Annotation-Model-Objects)
+
+
 *[Collections](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.collections)*
 *[Annotations](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Annotations)*
 *[BaseAnnotationObject](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.baseAnnotationObject)*
