@@ -1,5 +1,8 @@
 ![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png)
 
+# Tutorial
+
+---
 ## Contents
 
 * [Quickstart](#)

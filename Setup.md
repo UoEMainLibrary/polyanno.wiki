@@ -1,6 +1,8 @@
 ![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png)
 
-## Setup Options
+# Setup 
+
+---
 
 ## Contents
 
@@ -11,7 +13,7 @@
 
 
 ---
-### Dependencies
+## Dependencies
 
 This package is dependent on:
  - JQuery
@@ -74,7 +76,7 @@ At the bottom of the body:
 
 
 ---
-### Page Structure
+## Page Structure
 
 For the components to lad into, you need to have certain HTML objects on the page:
 
@@ -104,7 +106,7 @@ For the components to lad into, you need to have certain HTML objects on the pag
 
 
 ---
-### The Image
+## The Image
 
 Firstly you need to define the **imageSelected** variable. These needs to be the URL for the image in the IIIF info.json format.
 
@@ -117,7 +119,7 @@ In the application for the University of Edinburgh Polyglot website, this defini
 
 
 ---
-### Setup Function
+## Setup Function
 
 To get started you need to run **polyanno_setup** function.
 ```
