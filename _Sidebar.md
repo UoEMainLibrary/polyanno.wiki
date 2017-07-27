@@ -1,9 +1,9 @@
 *  ### [Home](https://github.com/UoEMainLibrary/polyanno/wiki)
 
-*  ### [How It Works](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works)
-*  [Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Objects)
-*  [Polyanno Processes](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Processes)
-*  [Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Voting)
+*  ### [How It Works](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks)
+*  [Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Objects)
+*  [Polyanno Processes](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Processes)
+*  [Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Voting)
 
 *  ### [Tutorial](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
 *  [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)

@@ -19,13 +19,13 @@ This Wiki is under development so please be patient as these links may be changi
 
 
 ### How It Works
-[Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Objects)
+[Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Objects)
 
 
-[Polyanno Processes](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Processes)
+[Polyanno Processes](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Processes)
 
 
-[Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Voting)
+[Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Voting)
 
 ### Tutorial
 [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
@@ -58,16 +58,20 @@ This Wiki is under development so please be patient as these links may be changi
 [Annotation Model Objects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Annotation-Model-Objects)
 
 
-*[Collections](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.collections)*
-*[Annotations](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Annotations)*
-*[BaseAnnotationObject](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.baseAnnotationObject)*
-*[BaseTextObject](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.baseTextObject)*
-*[Transcriptions](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Transcriptions)*
-*[Translations](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Translations)*
-*[Vectors](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Vectors)*
+* *[Collections](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.collections)*
+* *[Annotations](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Annotations)*
+* *[BaseAnnotationObject](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.baseAnnotationObject)*
+* *[BaseTextObject](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Polyanno.baseTextObject)*
+* *[Transcriptions](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Transcriptions)*
+* *[Translations](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Translations)*
+* *[Vectors](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Vectors)*
+
+
 [UI Objects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#UI-Objects)
-*[Editors](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Editors)*
-*[Selected](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Selected)*
+
+
+* *[Editors](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Editors)*
+* *[Selected](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Selected)*
 
 
 --- 
