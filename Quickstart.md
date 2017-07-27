@@ -1,5 +1,12 @@
-![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/polyannoFullLogoLowRes.png)
+![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png)
 
+## Contents
+
+* [Quickstart](#)
+* [Demos](#)
+
+
+---
 # Quickstart
 
 ### 1. Install NodeJS
@@ -72,7 +79,7 @@ If you don't have any IIIF images of your own then don't worry! You can go find 
 So there you go! Hope that has been helpful (and not too patronising for the more advanced technical users)! Happy annotating!
 
 
-
+--- 
 ## Demos
 
 

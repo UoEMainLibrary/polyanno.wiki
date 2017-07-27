@@ -2,6 +2,15 @@
 
 ## Setup Options
 
+## Contents
+
+* [Dependencies](#)
+* [Page Structure](#)
+* [The Image](#)
+* [Setup Function](#)
+
+
+---
 ### Dependencies
 
 This package is dependent on:
@@ -63,9 +72,12 @@ At the bottom of the body:
 
 ```
 
+
+---
 ### Page Structure
 
 For the components to lad into, you need to have certain HTML objects on the page:
+
 
 ```html
 	<div data-role="main" class="ui-content">
@@ -90,6 +102,8 @@ For the components to lad into, you need to have certain HTML objects on the pag
 	</div>
 ```
 
+
+---
 ### The Image
 
 Firstly you need to define the **imageSelected** variable. These needs to be the URL for the image in the IIIF info.json format.
@@ -101,6 +115,8 @@ imageSelected = "https://images.is.ed.ac.uk/luna/servlet/iiif/UoEwmm~2~2~77099~1
 
 In the application for the University of Edinburgh Polyglot website, this definition is dynamic using the website URL to change it.
 
+
+---
 ### Setup Function
 
 To get started you need to run **polyanno_setup** function.

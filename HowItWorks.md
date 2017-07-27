@@ -189,7 +189,7 @@ Polyanno then generates a suggested new "parent" shape that encloses all of the 
 ![Annotation models](https://github.com/UoEMainLibrary/polyanno/wiki/images/linkingVectorMenuOpen.png)
 
 
-*The shape without a dedicated shape has the option in its editor to draw one for it inside the "parent" shape*
+*The "child" text without a dedicated shape has the option in its editor to draw one for it inside the "parent" shape*
 
 
 The connectingEquals process allows users to draw shapes for transcriptions and translations that are annotating an image but do not yet have anything specifying the image region specific to the text.
