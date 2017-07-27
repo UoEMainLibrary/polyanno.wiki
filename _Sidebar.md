@@ -5,7 +5,8 @@
 *  [Polyanno Processes](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Processes)
 *  [Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Voting)
 
-*  ### [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
+*  ### [Tutorial](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
+*  [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
 *  [Demos](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart#Demos)
 
 *  ### [Setup](https://github.com/UoEMainLibrary/polyanno/wiki/Setup)
