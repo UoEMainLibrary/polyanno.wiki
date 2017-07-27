@@ -16,8 +16,7 @@ The Polyanno package is designed to allow anyone to develop a lightweight, modul
 
 This Wiki is under development so please be patient as these links may be changing!
 
-
-
+---    
 ### How It Works
 [Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Objects)
 
@@ -27,12 +26,16 @@ This Wiki is under development so please be patient as these links may be changi
 
 [Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/HowItWorks#Polyanno-Voting)
 
+
+---
 ### Tutorial
 [Quickstart](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart)
 
 
 [Demos](https://github.com/UoEMainLibrary/polyanno/wiki/Quickstart#Demos)
 
+
+---
 ### Setup
 [Dependencies](https://github.com/UoEMainLibrary/polyanno/wiki/Setup#Dependencies)
 
@@ -45,6 +48,8 @@ This Wiki is under development so please be patient as these links may be changi
 
 [Setup Function](https://github.com/UoEMainLibrary/polyanno/wiki/Setup#setup-Function)
 
+
+--- 
 ### Polyanno API
 [Generic Polyanno Objects](https://github.com/UoEMainLibrary/polyanno/wiki/Polyanno#Generic-Polyanno-Objects)
 
