@@ -662,7 +662,7 @@ var myTranscription = new Polyanno.annotation({
 Property | Type | Default | Description
 --- | --- | --- | --- 
 **translation** | `String` | undefined | The id property of the Polyanno object of "the" translation into English of this transcription.
-**voting.rank** | `Number` | 0 | The number of up votes given to this object.
+**voting.rank** | `Number` | 0 | How this object ranks in the voting system for its "parent" translation, if one exists, compared against alternative "children". See [How It Works: Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Voting) for more information.
 
 
 
@@ -759,7 +759,7 @@ Currently the setup for Polyanno is working towards translations of the transcri
 Property | Type | Default | Description
 --- | --- | --- | --- 
 **transcription** | `String` | undefined | The id property of the Polyanno object of the transcription of the image.
-**voting.rank** | `Number` | 0 | The number of up votes given to this object.
+**voting.rank** | `Number` | 0 | How this object ranks in the voting system for its "parent" translation, if one exists, compared against alternative "children". See [How It Works: Polyanno Voting](https://github.com/UoEMainLibrary/polyanno/wiki/How-It-Works#Polyanno-Voting) for more information.
 
 
 
