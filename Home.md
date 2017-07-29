@@ -1,5 +1,7 @@
 
-![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png) | Package to develop crowd sourced transcription and translations of images!
+![University of Edinburgh Polyanno](https://github.com/UoEMainLibrary/polyanno/wiki/images/polyannoFullLogoLowRes.png)  
+
+Package to develop crowd sourced transcription and translations of images!
 
 
 ## Introduction

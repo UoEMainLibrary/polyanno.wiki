@@ -16,10 +16,11 @@
 
 * ### [Generic Polyanno Objects](#Generic-Polyanno-Objects)
 
-*  [urls](#Polyanno.urls)
-*  [colours](#Polyanno.colours)
+*  [URLs](#Polyanno.urls)
+*  [Colours](#Polyanno.colours)
 *  [HTML](#Polyanno.HTML)
-*  [intEffects](#Polyanno.intEffects)
+*  [Image](#Polyanno.image)
+*  [Effects](#Polyanno.intEffects)
 
 * ### [Annotation Model Objects](#Annotation-Model-Objects)
 
@@ -35,6 +36,14 @@
 
 *  [Editors](#Editors)
 *  [Selected](#Selected)
+*  [Leaflet](#Polyanno.L)
+
+* ### [Processes](#Processes)
+
+*  [textBox](#textBox)
+*  [textHighlighting](#textHighlighting)
+*  [linkingEquals](#linkingEquals)
+*  [buildingParents](#buildingParents)
 
 
 ---
@@ -226,11 +235,11 @@ Property | Type | Default | Description
 **transcription** | `String` |  | HTML stored as String
 **translation** | `String` |  | HTML stored as String
 **discussion** | `String` |  | HTML stored as String
+**newAnnotation** | `String` |  | HTML stored as String
 **textHighlightingCut** | `String` |  | HTML stored as String
 **textHighlightingOthers** | `String` |  | HTML stored as String
 **textHighlighting.transcription** | `String` |  | HTML stored as String
 **textHighlighting.translation** | `String` |  | HTML stored as String
-**newAnnotation** | `String` |  | HTML stored as String
 **buildingParents** | `String` |  | HTML stored as String
 **buildingParent.transcription** | `String` |  | HTML stored as String
 **buildingParent.translation** | `String` |  | HTML stored as String
@@ -267,6 +276,42 @@ None.
 ### Events
 
 None.
+
+
+
+---
+## Polyanno.image
+
+
+This is the information relating to the handling of the image itself.
+
+
+
+### Usage Example
+
+```js
+
+
+```
+
+
+
+
+### Methods
+
+Method | Returns | Description
+--- | --- | --- 
+**generateRegionURL(** coordinates **)** | `String` | Generates the URL parameters for the region of the image given the coordinates.
+**outerRectangle(** coordinates **)** | `String` | Generates the coordinates of the outer rectangle containing the region - simplified.
+**getIIIFURL(** imageJSON, coordinates, format **)** | `String` | Generates the IIIF API URL for the given image and parameters.
+**findTitle(** metadata **)** | `String` | Identifies the document title from the given metadata.
+**findDescription(** metadata **)** | `String` | Identifies the document description from the given metadata.
+
+
+### Events
+
+None.
+
 
 
 
@@ -950,35 +995,10 @@ translations | `Polyanno.collections Object` | | Polyanno collection of Polyanno
 targets | `Polyanno.collections Object` | | Polyanno collection of any valid JavaScript objects that are currently being handled
 currentlyEditing | `Boolean` | false | If true then 
 currentlyDeleting | `Boolean` | false | If true then 
-textHighlighting | `Object` |  | See textHighlighting object for more information.
-
-
-
-**Polyanno.selected.textHighlighting Properties**
-
-These are the properties used in the process of textHighlighting - when the user selects text within a transcription or translation in order to offer an alternative.
-
-
-
-### Usage Example
-
-```js
-
-```
 
 
 
 
-Property | Type | Default | Description
---- | --- | --- | --- 
-selected | `Selection Object` | null | The [JavaScript Selection Object](https://developer.mozilla.org/en-US/docs/Web/API/Selection) of the text that has been highlighted by the user.
-DOM | `DOM` | null | The HTML object, normally a span, wrapped around just the highlighted text.
-parentDOM | `DOM` | null | The HTML object, normally a span, wrapped around the text containing the highlighted text's DOM.
-oldContent | `String` | null | The original text content inside the highlighted text location.
-newContent | `String` | null | The new text content to replace the original in the highlighted text location
-DOMid | `String` | null | The id of the textHighlighting.DOM object.
-URI | `String` | null | The URI generated from the Polyanno.urls, setup storage options, and the DOMid - to be used as the id in the Polyanno.baseTextObject.
-fragment | `String` | null | The formatted string version of the selected object.
 
 
 
@@ -1085,6 +1105,142 @@ Method | Returns | Description
 
 
 
+---
+
+# Leaflet
+
+
+This is used for the interactions with the LeafletJS package and the associated plugins underneath Polyanno.
+
+
+---
+## Polyanno.L
+
+
+
+
+### Usage Example
+
+```js
+
+```
+
+
+
+### Properties
+
+Property | Type | Default | Description
+--- | --- | --- | --- 
+DOM | `DOM` | undefined | The HTML object of the editor within the UI.
+id | `String` | Random | The HTML id assigned ot the editor DOM object.
+
+
+
+
+### Methods (Singular)
+
+Method | Returns | Description
+--- | --- | --- 
+**update(** options **)** | `this` | Updates the properties of this editor to the include the options.
+
+
+
+
+
+
+---
+
+# Processes
+
+---
+
+
+These are the objects that are used to handle the processes to build and devlop the annotation models.
+
+
+
+
+
+---
+## Polyanno.textBox
+
+
+This handles the process of generating a new text annotation component through use of a textbox.
+
+
+
+
+### Usage Example
+
+```js
+
+```
+
+
+
+
+### Methods
+
+* Methods inherited from Polyanno.collections
+
+Method | Returns | Description
+--- | --- | --- 
+**new(** editor **)** | `this` | Finds the relevant information and builds the annotation model components for the new text.
+
+
+
+
+
+---
+## Polyanno.textHighlighting
+
+
+These are the properties used in the process of textHighlighting - when the user selects text within a transcription or translation in order to offer an alternative.
+
+
+
+### Usage Example
+
+```js
+
+```
+
+
+
+### Properties
+
+Property | Type | Default | Description
+--- | --- | --- | --- 
+selected | `Selection Object` | null | The [JavaScript Selection Object](https://developer.mozilla.org/en-US/docs/Web/API/Selection) of the text that has been highlighted by the user.
+DOM | `DOM` | null | The HTML object, normally a span, wrapped around just the highlighted text.
+parentDOM | `DOM` | null | The HTML object, normally a span, wrapped around the text containing the highlighted text's DOM.
+oldContent | `String` | null | The original text content inside the highlighted text location.
+newContent | `String` | null | The new text content to replace the original in the highlighted text location
+DOMid | `String` | null | The id of the textHighlighting.DOM object.
+URI | `String` | null | The URI generated from the Polyanno.urls, setup storage options, and the DOMid - to be used as the id in the Polyanno.baseTextObject.
+fragment | `String` | null | The formatted string version of the selected object.
+
+
+
+
+
+
+
+### Methods
+
+
+Method | Returns | Description
+--- | --- | --- 
+**getSelected()** | `Selection Object` | Identifies and returns the text the user has selected.
+**findSpanClass(** startParentClass **)** | `String` | Identifies and returns the relevant HTML DOM classes to be used for hte span enclosing the selected text.
+**strangeTrimmingFunction(** text **)** | `String` | Formats the Selection object into an appropriate String.
+**menu.newText()** | `this` | Sets up the event listeners to trigger the relevant menus for the text currently selected and under consideration.
+**menu.oldText()** | `this` | Sets up the event listeners to trigger the relevant menus for the text currently selected once the user has confirmed the need to isolate it to add more information.
+**setOESC(** outerElementHTML, previousSpanContent, previousSpan **)** | `String` | Generates the first part of the HTML string of the new elements to wrap around the selected text.
+**setOEEC(** outerElementHTML, nextSpanContent, nextSpan **)** | `String` | Generates the end part of the HTML string of the new elements to wrap around the selected text.
+**extractProperties(** selection, classCheck **)** | `this` | Identifies and generates all the relevant metadata and properties to build the annotation model(s) around the selected text.
+**new(** base **)** | `this` | Creates the annotation model components for the selected text.
+
 
 
 
@@ -1120,6 +1276,8 @@ leafletControl | `Leaflet Draw Control Object` | | Defining the control options 
 
 
 
+
+
 ---
 ## Polyanno.buildingParents
 
@@ -1146,7 +1304,9 @@ vectors | `Array` | [] | The vectors being linked together in order.
 transcriptions | `Array` | [] | The transcriptions being linked together in order.
 translations | `Array` | [] | The translations being linked together in order.
 parent | `Object` |  | See the parent object properties below.
-
+vector | `Object` |  | See the vector object properties below.
+annos | `Object` |  | See the anno object properties below.
+numbers | `Object` |  | See the numbers object properties below.
 
 
 **Parent Object Properties**
@@ -1159,17 +1319,37 @@ translations | `` | false | The new translation parent generated.
 
 
 
+
+
+
+
 ### Methods
 
 Method | Returns | Description
 --- | --- | --- 
-**clicked(** vector **)** | `this` | Function to implement result of a shape being selected whilst the buildingParents process is undergoing.
-
-
-
-
-
-
+**btn_events()** | `this` | Sets up listeners for the buttons needed to activate and interact with the buildingParents process.
+**activated()** | `this` | Enables the buildingParents process.
+**deactivated()** | `this` | Disables the buildingParents process.
+**listeners()** | `this` | Sets up event listeners active whilst the buildingParents process is undergoing.
+**clicked(** vector **)** | `this` | Implements result of a shape being selected whilst the buildingParents process is undergoing.
+**submitted(** vector **)** | `this` | Triggered when the user submits the final children selection.
+**addParentLayer()** | `this` | Adds the new parent vector to the Leaflet map.
+**vector.calculateNewParent(** shape1, shape2, merge_array **)** | `Array` | Function to calculate the suggested coordinates for the new parent vector.
+**vector.new(** shapeToCopy **)** | `this` | Starts building the new suggested parent annotation model vector components given the first child vector to be included.
+**vector.update(** temp_shape_layer, new_vec_layer, merge_array **)** | `this` | Updates the suggested annotation model components to include the new child vector selected.
+**vector.remove(** vec_removed, merge_shape **)** | `this` | Updates the suggested annotation model components to remove the child vector selected.
+**vector.submitted(** merged_vector **)** | `this` | Develops and implements the final parent vector annotation model components built.
+**numbers.add(** new_vec, number **)** | `this` | Updates the number labels of the ordering of the child vectors to include the new child vector selected.
+**numbers.remove(** vec_removed, merge_array, array_index **)** | `this` | Updates the number labels of the ordering of the child vectors to remove the child vector selected.
+**numbers.rearrange(** old_array_index, new_array_index **)** | `this` | Rearranges the numbers to accomodate for changes.
+**annos.addSpan(** this_json, text_type **)** | `this` | Adds the text components of the annotation models of the new child included to the suggested parent model texts.
+**annos.addJSON(** new_vec, textType **)** | `this` | Adds the text components of the annotation models of the new child included to the suggested parent model texts.
+**annos.addText(** merged_vector, textType **)** | `this` | Adds the text components of the annotation models of the new child included to the suggested parent model texts.
+**annos.add(** new_vector **)** | `this` | Adds the text components of the annotation models of the new child included to the suggested parent model texts.
+**annos.remove(** vectorRemoved **)** | `this` | Removes the text components of the annotation models of the child included from the suggested parent model texts.
+**annos.removeText(** text_type, children_array, vec **)** | `this` | Removes the text components of the annotation models of the child included from the suggested parent model texts.
+**annos.updateChildren(** merged_vector, merged_text, textType **)** | `this` | Updates the children text components of the annotation models to include information about the new parent components generated.
+**annos.submitted(** merged_vector **)** | `this` | Triggered once the user has confirmed the final parent, and starts necessary relevant processes.
 
 
 
